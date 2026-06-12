@@ -1,0 +1,40 @@
+QUIMICAMPO - INSTRUCCIONES DE PUBLICACION (GRATIS, SIN CLAUDE)
+================================================================
+
+CONTENIDO DE ESTA CARPETA
+- index.html  -> la aplicacion completa
+- manifest.json, sw.js, icon-192.png, icon-512.png -> archivos que la hacen
+  instalable como app en el celular (PWA) y usable sin conexion.
+
+OPCION RECOMENDADA: GITHUB PAGES (hosting gratuito)
+1. Crear una cuenta gratuita en https://github.com
+2. Boton "+" (arriba a la derecha) -> "New repository".
+   Nombre: quimicampo | Visibilidad: Public | "Create repository".
+3. En el repositorio: "uploading an existing file" -> arrastrar los 5 archivos
+   de esta carpeta (NO el zip, los archivos sueltos) -> "Commit changes".
+4. Settings -> Pages -> en "Branch" elegir "main" y carpeta "/ (root)" -> Save.
+5. Esperar 1-2 minutos. La URL queda como:
+   https://TU-USUARIO.github.io/quimicampo/
+6. En Moodle: agregar un recurso "URL" con ese enlace.
+
+COMO LA INSTALAN LOS ESTUDIANTES (sin app store, sin cuenta)
+- Android (Chrome): abrir el enlace -> menu (tres puntos) ->
+  "Agregar a la pantalla principal" o "Instalar aplicacion".
+- iPhone (Safari): abrir el enlace -> boton Compartir ->
+  "Agregar a pantalla de inicio".
+El icono queda como una app mas; despues de la primera carga funciona
+incluso sin internet.
+
+VERIFICACION DE FINALIZACION
+La app no envia datos a ningun servidor. Para chequear quien termino:
+1. Crear en Moodle una "Tarea" de texto en linea: "Pegue su codigo de
+   finalizacion (IQ-XXXX)". El legajo ya lo tiene Moodle.
+2. Exportar las entregas y, en la app, entrar a "Acceso docente"
+   (clave: FCA-2026) -> "Verificar en lote" -> pegar legajo y codigo,
+   una linea por estudiante.
+
+IMPORTANTE
+- El progreso se guarda en cada celular (localStorage): si el estudiante
+  borra los datos del navegador o cambia de telefono, vuelve a empezar.
+- El codigo IQ-XXXX depende del legajo: copiar el codigo de otro companero
+  no sirve, porque no valida contra su propio legajo.

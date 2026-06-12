@@ -1,0 +1,26 @@
+{
+  "name": "QuimiCampo - Introducción a la Química",
+  "short_name": "QuimiCampo",
+  "description": "Práctica de nomenclatura, formulación, balanceo, mol y estequiometría. FCA-UNMdP.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F1F6EE",
+  "theme_color": "#2E7D32",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
